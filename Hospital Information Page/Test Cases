@@ -1,0 +1,47 @@
+Test Case 1
+
+Action:
+Open index.html in a web browser.
+
+Expected Output:
+The hospital information page should open successfully.
+
+----------------------------------------
+
+Test Case 2
+
+Action:
+Check the Departments section.
+
+Expected Output:
+The available hospital departments should be displayed.
+
+----------------------------------------
+
+Test Case 3
+
+Action:
+Check the Doctors table.
+
+Expected Output:
+Doctor names, departments, and experience should be displayed.
+
+----------------------------------------
+
+Test Case 4
+
+Action:
+Check the Services and Facilities sections.
+
+Expected Output:
+Hospital services and facilities should be displayed as lists.
+
+----------------------------------------
+
+Test Case 5
+
+Action:
+Check the Contact Us section.
+
+Expected Output:
+Hospital address, phone number, and email should be displayed.
